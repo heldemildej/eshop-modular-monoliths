@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37027.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Bootstrapper", "Bootstrapper", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Modules", "Modules", "{1428E0E9-7DC3-4291-A842-EF50E6D81A08}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shared", "Shared", "{879E70D9-4A53-416F-A28E-2E68AD04F11D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Api", "src\Bootstrapper\Api\Api.csproj", "{F735CBCA-C640-43A7-8E27-6C101F2513ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F735CBCA-C640-43A7-8E27-6C101F2513ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F735CBCA-C640-43A7-8E27-6C101F2513ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F735CBCA-C640-43A7-8E27-6C101F2513ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F735CBCA-C640-43A7-8E27-6C101F2513ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F735CBCA-C640-43A7-8E27-6C101F2513ED} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9C5A329E-9DAD-45F4-A50F-27E735D533C9}
+	EndGlobalSection
+EndGlobal
